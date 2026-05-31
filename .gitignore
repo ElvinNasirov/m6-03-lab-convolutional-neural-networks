@@ -1,0 +1,8 @@
+
+# Local datasets
+/data/
+
+# Python/Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
